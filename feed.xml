@@ -5,13 +5,23 @@
     <link>https://guardianesdelpulque.org</link>
     <description>Pulque, tierra y maguey: artículos, guías y proyectos.</description>
     <language>es-mx</language>
-    <lastBuildDate>Fri, 27 Nov 2026 21:53:10 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 20:49:55 GMT</lastBuildDate>
     <atom:link href="https://guardianesdelpulque.org/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://guardianesdelpulque.org/images/logo_transparente.png</url>
       <title>Guardianes del Pulque</title>
       <link>https://guardianesdelpulque.org</link>
     </image>
+
+    <item>
+      <title>Arnica mexicana: la flor que huele a montaña y calma los golpes</title>
+      <link>https://guardianesdelpulque.org/articulos/arnica-mexicana-la-flor-que-huele-a-montana-y-calma-los-golpes/arnica-mexicana-la-flor-que-huele-a-montana-y-calma-los-golpes.html</link>
+      <guid isPermaLink="true">https://guardianesdelpulque.org/articulos/arnica-mexicana-la-flor-que-huele-a-montana-y-calma-los-golpes/arnica-mexicana-la-flor-que-huele-a-montana-y-calma-los-golpes.html</guid>
+      <description>¿Por qué los campesinos de la Sierra Gorda confían más en la árnica silvestre que en la pomada de la farmacia?</description>
+      <category>Medicina</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://guardianesdelpulque.org/articulos/arnica-mexicana-la-flor-que-huele-a-montana-y-calma-los-golpes/arnica-mexicana-la-flor-que-huele-a-montana-y-calma-los-golpes.png" type="image/png" length="0"/>
+    </item>
 
     <item>
       <title>El aroma oculto del tiempo: cómo la ceniza volcánica y el carbono 14 deciden la edad de los huesos en México</title>
