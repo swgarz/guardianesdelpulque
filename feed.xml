@@ -5,13 +5,23 @@
     <link>https://guardianesdelpulque.org</link>
     <description>Pulque, tierra y maguey: artículos, guías y proyectos.</description>
     <language>es-mx</language>
-    <lastBuildDate>Sat, 28 Nov 2026 20:49:55 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 21:03:32 GMT</lastBuildDate>
     <atom:link href="https://guardianesdelpulque.org/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://guardianesdelpulque.org/images/logo_transparente.png</url>
       <title>Guardianes del Pulque</title>
       <link>https://guardianesdelpulque.org</link>
     </image>
+
+    <item>
+      <title>Cuando el oso de agua llega al espacio: la vida imposible de los tardígrados</title>
+      <link>https://guardianesdelpulque.org/articulos/cuando-el-oso-de-agua-llega-al-espacio-la-vida-imposible-de-los-tardigrados/cuando-el-oso-de-agua-llega-al-espacio-la-vida-imposible-de-los-tardigrados.html</link>
+      <guid isPermaLink="true">https://guardianesdelpulque.org/articulos/cuando-el-oso-de-agua-llega-al-espacio-la-vida-imposible-de-los-tardigrados/cuando-el-oso-de-agua-llega-al-espacio-la-vida-imposible-de-los-tardigrados.html</guid>
+      <description>Una criatura que parece de cuento sobrevive al vacío y la radiación del cosmos. ¿Por qué los tardígrados no mueren donde todo lo demás sí?</description>
+      <category>Biologia</category>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://guardianesdelpulque.org/articulos/cuando-el-oso-de-agua-llega-al-espacio-la-vida-imposible-de-los-tardigrados/cuando-el-oso-de-agua-llega-al-espacio-la-vida-imposible-de-los-tardigrados.png" type="image/png" length="0"/>
+    </item>
 
     <item>
       <title>Arnica mexicana: la flor que huele a montaña y calma los golpes</title>
