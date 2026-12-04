@@ -5,13 +5,23 @@
     <link>https://guardianesdelpulque.org</link>
     <description>Pulque, tierra y maguey: artículos, guías y proyectos.</description>
     <language>es-mx</language>
-    <lastBuildDate>Fri, 04 Dec 2026 08:12:59 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:26:55 GMT</lastBuildDate>
     <atom:link href="https://guardianesdelpulque.org/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://guardianesdelpulque.org/images/logo_transparente.png</url>
       <title>Guardianes del Pulque</title>
       <link>https://guardianesdelpulque.org</link>
     </image>
+
+    <item>
+      <title>Ojos que no se parecen: cómo la evolución reinventó la visión más de una vez</title>
+      <link>https://guardianesdelpulque.org/articulos/ojos-que-no-se-parecen-como-la-evolucion-reinvento-la-vision-mas-de-una-vez/ojos-que-no-se-parecen-como-la-evolucion-reinvento-la-vision-mas-de-una-vez.html</link>
+      <guid isPermaLink="true">https://guardianesdelpulque.org/articulos/ojos-que-no-se-parecen-como-la-evolucion-reinvento-la-vision-mas-de-una-vez/ojos-que-no-se-parecen-como-la-evolucion-reinvento-la-vision-mas-de-una-vez.html</guid>
+      <description>En una charca de Veracruz y en un bosque de Chiapas, bestias distintas resolvieron la luz a su modo. ¿Por qué la naturaleza repite el ojo?</description>
+      <category>Evolucion</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://guardianesdelpulque.org/articulos/ojos-que-no-se-parecen-como-la-evolucion-reinvento-la-vision-mas-de-una-vez/ojos-que-no-se-parecen-como-la-evolucion-reinvento-la-vision-mas-de-una-vez.png" type="image/png" length="0"/>
+    </item>
 
     <item>
       <title>La diosa y el dios en una sola palabra: cómo Ometeotl explica el equilibrio en el Valle de México</title>
