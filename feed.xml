@@ -5,13 +5,23 @@
     <link>https://guardianesdelpulque.org</link>
     <description>Pulque, tierra y maguey: artículos, guías y proyectos.</description>
     <language>es-mx</language>
-    <lastBuildDate>Fri, 04 Dec 2026 21:26:55 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 21:13:15 GMT</lastBuildDate>
     <atom:link href="https://guardianesdelpulque.org/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://guardianesdelpulque.org/images/logo_transparente.png</url>
       <title>Guardianes del Pulque</title>
       <link>https://guardianesdelpulque.org</link>
     </image>
+
+    <item>
+      <title>Cómo el papel picado de Huixcolotla sobrevive al filo y al viento</title>
+      <link>https://guardianesdelpulque.org/articulos/como-el-papel-picado-de-huixcolotla-sobrevive-al-filo-y-al-viento/como-el-papel-picado-de-huixcolotla-sobrevive-al-filo-y-al-viento.html</link>
+      <guid isPermaLink="true">https://guardianesdelpulque.org/articulos/como-el-papel-picado-de-huixcolotla-sobrevive-al-filo-y-al-viento/como-el-papel-picado-de-huixcolotla-sobrevive-al-filo-y-al-viento.html</guid>
+      <description>El papel picado de Huixcolotla se corta con gubias y fuerza de muñeca: aquí lo que nunca ves en las fiestas.</description>
+      <category>Arte</category>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://guardianesdelpulque.org/articulos/como-el-papel-picado-de-huixcolotla-sobrevive-al-filo-y-al-viento/como-el-papel-picado-de-huixcolotla-sobrevive-al-filo-y-al-viento.png" type="image/png" length="0"/>
+    </item>
 
     <item>
       <title>Ojos que no se parecen: cómo la evolución reinventó la visión más de una vez</title>
