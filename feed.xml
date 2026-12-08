@@ -5,13 +5,23 @@
     <link>https://guardianesdelpulque.org</link>
     <description>Pulque, tierra y maguey: artículos, guías y proyectos.</description>
     <language>es-mx</language>
-    <lastBuildDate>Sun, 06 Dec 2026 21:02:16 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 02:45:29 GMT</lastBuildDate>
     <atom:link href="https://guardianesdelpulque.org/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://guardianesdelpulque.org/images/logo_transparente.png</url>
       <title>Guardianes del Pulque</title>
       <link>https://guardianesdelpulque.org</link>
     </image>
+
+    <item>
+      <title>El rumor que empuja al mar: cómo las olas y mareas transforman la costa mexicana</title>
+      <link>https://guardianesdelpulque.org/articulos/el-rumor-que-empuja-al-mar-como-las-olas-y-mareas-transforman-la-costa-mexicana/el-rumor-que-empuja-al-mar-como-las-olas-y-mareas-transforman-la-costa-mexicana.html</link>
+      <guid isPermaLink="true">https://guardianesdelpulque.org/articulos/el-rumor-que-empuja-al-mar-como-las-olas-y-mareas-transforman-la-costa-mexicana/el-rumor-que-empuja-al-mar-como-las-olas-y-mareas-transforman-la-costa-mexicana.html</guid>
+      <description>En Bahía de Banderas, una ola puede viajar miles de kilómetros hasta tocar la arena bajo tus pies.</description>
+      <category>Agua</category>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://guardianesdelpulque.org/articulos/el-rumor-que-empuja-al-mar-como-las-olas-y-mareas-transforman-la-costa-mexicana/el-rumor-que-empuja-al-mar-como-las-olas-y-mareas-transforman-la-costa-mexicana.png" type="image/png" length="0"/>
+    </item>
 
     <item>
       <title>Lo que esconde el brillo de la Talavera poblana: una historia de tierras, fuegos y esmaltes que viajaron siglos</title>
