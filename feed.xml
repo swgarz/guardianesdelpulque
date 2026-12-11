@@ -5,13 +5,23 @@
     <link>https://guardianesdelpulque.org</link>
     <description>Pulque, tierra y maguey: artículos, guías y proyectos.</description>
     <language>es-mx</language>
-    <lastBuildDate>Tue, 08 Dec 2026 02:45:29 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:16:42 GMT</lastBuildDate>
     <atom:link href="https://guardianesdelpulque.org/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://guardianesdelpulque.org/images/logo_transparente.png</url>
       <title>Guardianes del Pulque</title>
       <link>https://guardianesdelpulque.org</link>
     </image>
+
+    <item>
+      <title>Despertar en la niebla: lo que la anestesia revela (y esconde) sobre la conciencia</title>
+      <link>https://guardianesdelpulque.org/articulos/despertar-en-la-niebla-lo-que-la-anestesia-revela-y-esconde-sobre-la-conciencia/despertar-en-la-niebla-lo-que-la-anestesia-revela-y-esconde-sobre-la-conciencia.html</link>
+      <guid isPermaLink="true">https://guardianesdelpulque.org/articulos/despertar-en-la-niebla-lo-que-la-anestesia-revela-y-esconde-sobre-la-conciencia/despertar-en-la-niebla-lo-que-la-anestesia-revela-y-esconde-sobre-la-conciencia.html</guid>
+      <description>Un campesino en Puebla despierta de una cirugía y no recuerda nada. ¿A dónde fue su mente durante la anestesia?</description>
+      <category>Cerebro</category>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://guardianesdelpulque.org/articulos/despertar-en-la-niebla-lo-que-la-anestesia-revela-y-esconde-sobre-la-conciencia/despertar-en-la-niebla-lo-que-la-anestesia-revela-y-esconde-sobre-la-conciencia.png" type="image/png" length="0"/>
+    </item>
 
     <item>
       <title>El rumor que empuja al mar: cómo las olas y mareas transforman la costa mexicana</title>
