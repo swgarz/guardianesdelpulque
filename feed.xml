@@ -5,13 +5,23 @@
     <link>https://guardianesdelpulque.org</link>
     <description>Pulque, tierra y maguey: artículos, guías y proyectos.</description>
     <language>es-mx</language>
-    <lastBuildDate>Fri, 11 Dec 2026 06:16:42 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:27:09 GMT</lastBuildDate>
     <atom:link href="https://guardianesdelpulque.org/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://guardianesdelpulque.org/images/logo_transparente.png</url>
       <title>Guardianes del Pulque</title>
       <link>https://guardianesdelpulque.org</link>
     </image>
+
+    <item>
+      <title>Ceviche bajo la lupa: por qué el pescado 'se cocina' sin fuego</title>
+      <link>https://guardianesdelpulque.org/articulos/ceviche-bajo-la-lupa-por-que-el-pescado-se-cocina-sin-fuego/ceviche-bajo-la-lupa-por-que-el-pescado-se-cocina-sin-fuego.html</link>
+      <guid isPermaLink="true">https://guardianesdelpulque.org/articulos/ceviche-bajo-la-lupa-por-que-el-pescado-se-cocina-sin-fuego/ceviche-bajo-la-lupa-por-que-el-pescado-se-cocina-sin-fuego.html</guid>
+      <description>¿Por qué el pescado del ceviche cambia de color y textura solo con limón? La ciencia detrás de un platillo fresco y ácido.</description>
+      <category>Ciencia</category>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://guardianesdelpulque.org/articulos/ceviche-bajo-la-lupa-por-que-el-pescado-se-cocina-sin-fuego/ceviche-bajo-la-lupa-por-que-el-pescado-se-cocina-sin-fuego.png" type="image/png" length="0"/>
+    </item>
 
     <item>
       <title>Despertar en la niebla: lo que la anestesia revela (y esconde) sobre la conciencia</title>
