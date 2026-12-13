@@ -5,13 +5,23 @@
     <link>https://guardianesdelpulque.org</link>
     <description>Pulque, tierra y maguey: artículos, guías y proyectos.</description>
     <language>es-mx</language>
-    <lastBuildDate>Sat, 12 Dec 2026 06:27:09 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 05:08:19 GMT</lastBuildDate>
     <atom:link href="https://guardianesdelpulque.org/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://guardianesdelpulque.org/images/logo_transparente.png</url>
       <title>Guardianes del Pulque</title>
       <link>https://guardianesdelpulque.org</link>
     </image>
+
+    <item>
+      <title>La telaraña que resiste tormentas: cómo la seda de araña pone en jaque al acero</title>
+      <link>https://guardianesdelpulque.org/articulos/la-telarana-que-resiste-tormentas-como-la-seda-de-arana-pone-en-jaque-al-acero/la-telarana-que-resiste-tormentas-como-la-seda-de-arana-pone-en-jaque-al-acero.html</link>
+      <guid isPermaLink="true">https://guardianesdelpulque.org/articulos/la-telarana-que-resiste-tormentas-como-la-seda-de-arana-pone-en-jaque-al-acero/la-telarana-que-resiste-tormentas-como-la-seda-de-arana-pone-en-jaque-al-acero.html</guid>
+      <description>Ningún hilo industrial iguala lo que las arañas tejen en una noche húmeda de Veracruz. ¿Por qué la seda vence al acero?</description>
+      <category>Fibras</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://guardianesdelpulque.org/articulos/la-telarana-que-resiste-tormentas-como-la-seda-de-arana-pone-en-jaque-al-acero/la-telarana-que-resiste-tormentas-como-la-seda-de-arana-pone-en-jaque-al-acero.png" type="image/png" length="0"/>
+    </item>
 
     <item>
       <title>Ceviche bajo la lupa: por qué el pescado 'se cocina' sin fuego</title>
