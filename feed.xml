@@ -5,13 +5,23 @@
     <link>https://guardianesdelpulque.org</link>
     <description>Pulque, tierra y maguey: artículos, guías y proyectos.</description>
     <language>es-mx</language>
-    <lastBuildDate>Sun, 13 Dec 2026 05:08:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 04:04:27 GMT</lastBuildDate>
     <atom:link href="https://guardianesdelpulque.org/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://guardianesdelpulque.org/images/logo_transparente.png</url>
       <title>Guardianes del Pulque</title>
       <link>https://guardianesdelpulque.org</link>
     </image>
+
+    <item>
+      <title>Hormigas de lluvia: la noche que Oaxaca huele a chicatana</title>
+      <link>https://guardianesdelpulque.org/articulos/hormigas-de-lluvia-la-noche-que-oaxaca-huele-a-chicatana/hormigas-de-lluvia-la-noche-que-oaxaca-huele-a-chicatana.html</link>
+      <guid isPermaLink="true">https://guardianesdelpulque.org/articulos/hormigas-de-lluvia-la-noche-que-oaxaca-huele-a-chicatana/hormigas-de-lluvia-la-noche-que-oaxaca-huele-a-chicatana.html</guid>
+      <description>Una sola noche, cientos de alas, y una cacería de sabor en la sierra oaxaqueña. ¿Por qué cazarlas sólo cuando llueve?</description>
+      <category>Insectos</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://guardianesdelpulque.org/articulos/hormigas-de-lluvia-la-noche-que-oaxaca-huele-a-chicatana/hormigas-de-lluvia-la-noche-que-oaxaca-huele-a-chicatana.png" type="image/png" length="0"/>
+    </item>
 
     <item>
       <title>La telaraña que resiste tormentas: cómo la seda de araña pone en jaque al acero</title>
