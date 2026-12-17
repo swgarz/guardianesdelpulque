@@ -5,13 +5,23 @@
     <link>https://guardianesdelpulque.org</link>
     <description>Pulque, tierra y maguey: artículos, guías y proyectos.</description>
     <language>es-mx</language>
-    <lastBuildDate>Tue, 15 Dec 2026 10:26:36 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:09:08 GMT</lastBuildDate>
     <atom:link href="https://guardianesdelpulque.org/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://guardianesdelpulque.org/images/logo_transparente.png</url>
       <title>Guardianes del Pulque</title>
       <link>https://guardianesdelpulque.org</link>
     </image>
+
+    <item>
+      <title>Cuando los lobos regresaron al Yellowstone: el río que aprendió a doblar sus curvas otra vez</title>
+      <link>https://guardianesdelpulque.org/articulos/cuando-los-lobos-regresaron-al-yellowstone-el-rio-que-aprendio-a-doblar-sus-curvas-otra-vez/cuando-los-lobos-regresaron-al-yellowstone-el-rio-que-aprendio-a-doblar-sus-curvas-otra-vez.html</link>
+      <guid isPermaLink="true">https://guardianesdelpulque.org/articulos/cuando-los-lobos-regresaron-al-yellowstone-el-rio-que-aprendio-a-doblar-sus-curvas-otra-vez/cuando-los-lobos-regresaron-al-yellowstone-el-rio-que-aprendio-a-doblar-sus-curvas-otra-vez.html</guid>
+      <description>¿Puede un aullido mover un río? La historia de los lobos en Yellowstone y la cascada que cambió el paisaje.</description>
+      <category>Mamiferos</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://guardianesdelpulque.org/articulos/cuando-los-lobos-regresaron-al-yellowstone-el-rio-que-aprendio-a-doblar-sus-curvas-otra-vez/cuando-los-lobos-regresaron-al-yellowstone-el-rio-que-aprendio-a-doblar-sus-curvas-otra-vez.png" type="image/png" length="0"/>
+    </item>
 
     <item>
       <title>El sol en la piel de Oaxaca: lo que la vitamina D hace por tus huesos (y tu sistema inmune)</title>
