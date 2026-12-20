@@ -5,13 +5,23 @@
     <link>https://guardianesdelpulque.org</link>
     <description>Pulque, tierra y maguey: artículos, guías y proyectos.</description>
     <language>es-mx</language>
-    <lastBuildDate>Sat, 19 Dec 2026 17:30:34 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 17:34:34 GMT</lastBuildDate>
     <atom:link href="https://guardianesdelpulque.org/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://guardianesdelpulque.org/images/logo_transparente.png</url>
       <title>Guardianes del Pulque</title>
       <link>https://guardianesdelpulque.org</link>
     </image>
+
+    <item>
+      <title>Murciélagos y delfines: el radar invisible que atraviesa la noche y el agua</title>
+      <link>https://guardianesdelpulque.org/articulos/murcielagos-y-delfines-el-radar-invisible-que-atraviesa-la-noche-y-el-agua/murcielagos-y-delfines-el-radar-invisible-que-atraviesa-la-noche-y-el-agua.html</link>
+      <guid isPermaLink="true">https://guardianesdelpulque.org/articulos/murcielagos-y-delfines-el-radar-invisible-que-atraviesa-la-noche-y-el-agua/murcielagos-y-delfines-el-radar-invisible-que-atraviesa-la-noche-y-el-agua.html</guid>
+      <description>¿Cómo ve un murciélago volando a ciegas sobre la Sierra de Huautla? La respuesta desafía lo que crees saber del oído.</description>
+      <category>Mamiferos</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://guardianesdelpulque.org/articulos/murcielagos-y-delfines-el-radar-invisible-que-atraviesa-la-noche-y-el-agua/murcielagos-y-delfines-el-radar-invisible-que-atraviesa-la-noche-y-el-agua.png" type="image/png" length="0"/>
+    </item>
 
     <item>
       <title>Lo que aprendió doña Luz: autonomía zapatista entre ceibas, lodo y silencio</title>
