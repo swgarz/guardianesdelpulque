@@ -5,13 +5,23 @@
     <link>https://guardianesdelpulque.org</link>
     <description>Pulque, tierra y maguey: artículos, guías y proyectos.</description>
     <language>es-mx</language>
-    <lastBuildDate>Sun, 20 Dec 2026 17:34:34 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:24:12 GMT</lastBuildDate>
     <atom:link href="https://guardianesdelpulque.org/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://guardianesdelpulque.org/images/logo_transparente.png</url>
       <title>Guardianes del Pulque</title>
       <link>https://guardianesdelpulque.org</link>
     </image>
+
+    <item>
+      <title>Colaborar o morir: las familias de aves que crían juntas en México</title>
+      <link>https://guardianesdelpulque.org/articulos/colaborar-o-morir-las-familias-de-aves-que-crian-juntas-en-mexico/colaborar-o-morir-las-familias-de-aves-que-crian-juntas-en-mexico.html</link>
+      <guid isPermaLink="true">https://guardianesdelpulque.org/articulos/colaborar-o-morir-las-familias-de-aves-que-crian-juntas-en-mexico/colaborar-o-morir-las-familias-de-aves-que-crian-juntas-en-mexico.html</guid>
+      <description>¿Por qué algunos pájaros mexicanos crían a sus polluelos en grupo, mientras otros huyen solos al primer silbido?</description>
+      <category>Aves</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://guardianesdelpulque.org/articulos/colaborar-o-morir-las-familias-de-aves-que-crian-juntas-en-mexico/colaborar-o-morir-las-familias-de-aves-que-crian-juntas-en-mexico.png" type="image/png" length="0"/>
+    </item>
 
     <item>
       <title>Murciélagos y delfines: el radar invisible que atraviesa la noche y el agua</title>
