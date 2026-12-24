@@ -5,13 +5,23 @@
     <link>https://guardianesdelpulque.org</link>
     <description>Pulque, tierra y maguey: artículos, guías y proyectos.</description>
     <language>es-mx</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:24:12 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:19:12 GMT</lastBuildDate>
     <atom:link href="https://guardianesdelpulque.org/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://guardianesdelpulque.org/images/logo_transparente.png</url>
       <title>Guardianes del Pulque</title>
       <link>https://guardianesdelpulque.org</link>
     </image>
+
+    <item>
+      <title>Bajo el follaje del roble: secretos del bosque que crece con bellotas</title>
+      <link>https://guardianesdelpulque.org/articulos/bajo-el-follaje-del-roble-secretos-del-bosque-que-crece-con-bellotas/bajo-el-follaje-del-roble-secretos-del-bosque-que-crece-con-bellotas.html</link>
+      <guid isPermaLink="true">https://guardianesdelpulque.org/articulos/bajo-el-follaje-del-roble-secretos-del-bosque-que-crece-con-bellotas/bajo-el-follaje-del-roble-secretos-del-bosque-que-crece-con-bellotas.html</guid>
+      <description>Lo que cabe en una bellota sostiene más vida que un campo entero de pasto. ¿Por qué hay ciervos donde hay robles?</description>
+      <category>Naturaleza</category>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://guardianesdelpulque.org/articulos/bajo-el-follaje-del-roble-secretos-del-bosque-que-crece-con-bellotas/bajo-el-follaje-del-roble-secretos-del-bosque-que-crece-con-bellotas.png" type="image/png" length="0"/>
+    </item>
 
     <item>
       <title>Colaborar o morir: las familias de aves que crían juntas en México</title>
